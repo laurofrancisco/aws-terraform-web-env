@@ -1,0 +1,13 @@
+# Arquivos de estado local do Terraform
+*.tfstate
+*.tfstate.*
+
+# Diretório de inicialização (.terraform) - contém os plugins/provedores baixados
+.terraform/
+
+# Arquivos de variáveis que podem conter senhas/chaves (nunca comitar .tfvars real)
+*.tfvars
+*.tfvars.json
+
+# Arquivo de log de travamento do Terraform
+.terraform.lock.hcl
